@@ -136,7 +136,8 @@ main { padding-bottom: var(--space-64); }
 /* Over ons: a grid of team cards. The photo block is a neutral surface with a blank until a real portrait comes. */
 .team { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-32) var(--space-24); grid-template-columns: repeat(auto-fit, minmax(128px, 1fr)); }
 .portrait { aspect-ratio: 1; background: var(--surface); border-radius: 12px; display: grid; place-items: center; margin-bottom: var(--space-16); font-size: var(--text-64); font-weight: 500; color: var(--accent); }
-.member p { color: var(--muted); margin: 0; }
+/* A long role breaks inside a narrow card: at its soft hyphen ("Aankoop-begeleiding" in content/nl.mjs), else anywhere. */
+.member p { color: var(--muted); margin: 0; hyphens: manual; overflow-wrap: break-word; }
 .member .role { color: var(--text); margin-bottom: var(--space-4); }
 .story { display: grid; gap: var(--space-48); align-items: start; margin-top: var(--space-32); }
 .story:first-child { margin-top: 0; }
