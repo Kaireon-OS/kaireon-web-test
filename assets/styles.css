@@ -319,7 +319,7 @@ dd { margin: 0; }
 @media (max-width: 520px) {
   .logo img { height: 28px; }
 }
-/* Phones: the logo and the menu entries do not fit in one row. The Contact button stays on the row of the logo, at the
+/* Phones: the logo and the menu entries do not fit in one row. The button for the first talk stays on the row of the logo, at the
    right; the other entries take their own row below it, spread out. */
 @media (max-width: 600px) {
   .site-head nav { display: contents; }
