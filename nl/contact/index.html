@@ -38,7 +38,7 @@
   <div class="wrap">
   <h1>Plan een kennismaking</h1>
   <p class="lede">Het eerste gesprek is gratis en vrijblijvend. Wij nemen binnen 1 werkdag contact met u op.</p>
-  
+  <a class="btn" href="#intake">Vraag de kennismaking aan</a>
 </div></section>
 <section class="section"><div class="wrap">
   <h2>Zo verloopt de kennismaking</h2>
@@ -57,7 +57,7 @@
     <label>Naam<input name="naam" autocomplete="name" required></label>
     <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
     <label>Telefoon<input name="telefoon" type="tel" autocomplete="tel"></label>
-    <label>Waarmee kunnen wij u helpen?<select name="onderwerp"><option value="kopen">Een woning kopen</option><option value="inrichting">Inrichting van mijn woning</option><option value="ontwikkelen">Een pand ontwikkelen of herbestemmen</option></select></label>
+    <label>Waarmee kunnen wij u helpen?<select name="onderwerp"><option value="kopen">Een woning kopen</option><option value="ontwikkelen">Een pand ontwikkelen of herbestemmen</option></select></label>
     
     <fieldset data-when="onderwerp=kopen"><legend class="sr">Uw zoektocht</legend>
       <label>Regio<select name="regio"><option value="">—</option><option>Costa Blanca</option><option>Valencia</option><option>Weet ik nog niet</option></select></label>
@@ -74,7 +74,7 @@
       <label>Wanneer wilt u kopen?<select name="tijdlijn"><option value="">—</option><option>Binnen 3 maanden</option><option>Binnen 3 tot 6 maanden</option><option>Binnen 6 tot 12 maanden</option><option>Ik oriënteer me nog</option></select></label>
     </fieldset>
     <fieldset data-when="onderwerp=ontwikkelen"><legend class="sr">Uw project</legend>
-      <label>Waar gaat uw interesse naar uit?<select name="interesse"><option value="">—</option><option>Een pand een andere bestemming geven (cambio de uso)</option><option>Een pand kopen en ontwikkelen</option><option>Mijn eigen pand ontwikkelen</option></select></label>
+      <label>Waar gaat uw interesse naar uit?<select name="interesse"><option value="">—</option><option>Een pand een andere bestemming geven (cambio de uso)</option><option>Een pand kopen en ontwikkelen</option><option>Mijn eigen pand ontwikkelen</option><option>Interieurontwerp en inrichting</option></select></label>
       <label>Heeft u al een pand of een locatie?<select name="pand"><option value="">—</option><option>Ja</option><option>Nee, nog niet</option></select></label>
       <fieldset data-when="pand=Ja"><label>Waar is het pand, en wat is het?<input name="pandomschrijving"></label></fieldset>
       <label>Indicatief investeringsbedrag<select name="investering"><option value="">—</option><option>Tot € 50.000</option><option>€ 50.000 tot € 100.000</option><option>€ 100.000 tot € 250.000</option><option>€ 250.000 tot € 500.000</option><option>Meer dan € 500.000</option><option>Weet ik nog niet</option></select></label>
@@ -109,7 +109,7 @@
       <text x="280" y="80" text-anchor="middle">voorstel</text>
     </svg><figcaption>Na uw bericht nemen wij contact op, op de manier die u kiest. Het eerste gesprek verplicht u tot niets.</figcaption></figure>
 <div class="rows steps">
-  <div><h3><span class="n">1.</span> Wij lezen uw antwoorden</h3><p>Uw bericht komt bij de collega voor uw onderwerp: kopen, inrichting of ontwikkelen. Zo hoeft u uw verhaal niet opnieuw te doen.</p></div>
+  <div><h3><span class="n">1.</span> Wij lezen uw antwoorden</h3><p>Uw bericht komt bij de collega voor uw onderwerp: kopen of ontwikkelen. Zo hoeft u uw verhaal niet opnieuw te doen.</p></div>
   <div><h3><span class="n">2.</span> Wij nemen contact op</h3><p>Op de manier die u kiest: telefoon, e-mail, WhatsApp of een videogesprek.</p></div>
   <div><h3><span class="n">3.</span> Het eerste gesprek</h3><p>U kunt al uw vragen stellen.</p></div>
   <div><h3><span class="n">4.</span> Een voorstel</h3><p>Na het gesprek krijgt u een persoonlijk voorstel.</p></div>
@@ -118,7 +118,9 @@
 <script>
   var form = document.getElementById('intake');
   var topic = new URLSearchParams(location.search).get('onderwerp');
-  if (topic) form.elements.onderwerp.value = topic;
+  // Only a subject that the form has. An old link with another subject keeps the first choice.
+  var subject = form.elements.onderwerp;
+  if ([].some.call(subject.options, function (o) { return o.value === topic; })) subject.value = topic;
   // Show a part only when its condition holds. A hidden part is switched off, so that its answers are not sent.
   function sync() {
     form.querySelectorAll('[data-when]').forEach(function (part) {
