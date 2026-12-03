@@ -197,15 +197,13 @@ main { padding-bottom: var(--space-64); }
 .drawing .link { stroke: var(--line); stroke-width: 2; }
 .drawing .to { stroke: var(--line); stroke-width: 2; stroke-dasharray: 4 4; }
 .drawing .bank { fill: var(--accent); fill-opacity: .35; }
-.drawing .own, .drawing .stay, .drawing .ground { fill: var(--text); fill-opacity: .1; }
-.drawing .stay { stroke: var(--accent); stroke-width: 2; stroke-dasharray: 4 4; }
+.drawing .own, .drawing .ground { fill: var(--text); fill-opacity: .1; }
 .drawing .unit { fill: var(--accent); fill-opacity: .35; stroke: var(--accent); stroke-width: 2; }
 .drawing .street { stroke: var(--text); stroke-width: 2; }
 .drawing .off { fill: var(--text); fill-opacity: .1; stroke: var(--line); stroke-width: 2; stroke-dasharray: 4 4; }
 .drawing .arrow { stroke: var(--accent); stroke-width: 3; }
 .drawing .head, .drawing .door { fill: var(--accent); }
 .drawing .cross { stroke: var(--text); stroke-width: 3; }
-.drawing .ring { fill: none; stroke: var(--accent); stroke-width: 2; stroke-dasharray: 6 6; }
 .drawing .land { fill: var(--text); fill-opacity: .1; }
 .drawing .track { fill: var(--text); fill-opacity: .1; }
 .drawing .score { fill: var(--accent); }
@@ -241,10 +239,6 @@ main { padding-bottom: var(--space-64); }
 .ask p { color: var(--muted); margin: 0; }
 .drawing text.region { fill: var(--accent); font-weight: 600; }
 .drawing.map svg { max-width: 380px; }
-/* Large figures: a short fact in the accent colour, with one line under it. */
-.figures { display: grid; gap: var(--space-32); grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
-.figures b { display: block; font-size: var(--text-40); font-weight: 500; line-height: 1.1; color: var(--accent); margin-bottom: var(--space-8); }
-.figures p { color: var(--muted); margin: 0; }
 /* A comparison: the row titles left, then one column per side; the last column is ours, in white. */
 .compare { width: 100%; border-collapse: collapse; }
 .compare th, .compare td { text-align: left; vertical-align: top; padding: var(--space-16) var(--space-16) var(--space-16) 0; border-top: 1px solid var(--line); }
@@ -324,8 +318,8 @@ dd { margin: 0; }
 @media (max-width: 520px) {
   .logo img { height: 28px; }
 }
-/* Phones: the logo and five menu entries do not fit in one row. The Contact button stays on the row of the logo, at the
-   right; the four other entries take their own row below it, spread out. */
+/* Phones: the logo and the menu entries do not fit in one row. The Contact button stays on the row of the logo, at the
+   right; the other entries take their own row below it, spread out. */
 @media (max-width: 600px) {
   .site-head nav { display: contents; }
   .site-head .wrap { column-gap: var(--space-8); }
