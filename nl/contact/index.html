@@ -38,7 +38,7 @@
   <div class="wrap">
   <h1>Plan een kennismaking</h1>
   <p class="lede">Het eerste gesprek is gratis en vrijblijvend. Wij nemen binnen 1 werkdag contact met u op.</p>
-  <a class="btn" href="#intake">Naar het formulier</a>
+  <a class="btn" href="mailto:office@kaireongroup.com">Mail ons voor een kennismaking</a>
 </div></section>
 <section class="section"><div class="wrap">
   <h2>Zo verloopt de kennismaking</h2>
@@ -51,44 +51,8 @@
 </div></section>
 <section class="section"><div class="wrap contact">
   <div>
-  <!-- NOT CONNECTED: this form sends nothing and stores nothing. It has no "action" on purpose.
-       Before go-live: give it a destination (see README, "Before go-live") and remove the notice below. -->
-  <form id="intake" novalidate>
-    <label>Naam<input name="naam" autocomplete="name" required></label>
-    <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
-    <label>Telefoon<input name="telefoon" type="tel" autocomplete="tel"></label>
-    <label>Waarmee kunnen wij u helpen?<select name="onderwerp"><option value="kopen">Een woning kopen</option><option value="ontwikkelen">Een pand ontwikkelen of herbestemmen</option></select></label>
-    
-    <fieldset data-when="onderwerp=kopen"><legend class="sr">Uw zoektocht</legend>
-      <label>Regio<select name="regio"><option value="">—</option><option>Costa Blanca</option><option>Valencia</option><option>Weet ik nog niet</option></select></label>
-      <label>Uw doel<select name="doel"><option value="">—</option><option>Tweede woning of pensioen</option><option>Belegging</option><option>Emigratie</option><option>Anders</option></select></label>
-      <fieldset class="wide towns" data-when="regio=Costa Blanca"><legend>Welke plaatsen hebben uw interesse?</legend>
-        <div><p>Costa Blanca Noord</p><div class="choices"><label><input type="checkbox" name="plaatsen" value="Dénia">Dénia</label><label><input type="checkbox" name="plaatsen" value="Jávea (Xàbia)">Jávea (Xàbia)</label><label><input type="checkbox" name="plaatsen" value="Moraira">Moraira</label><label><input type="checkbox" name="plaatsen" value="El Poble Nou de Benitatxell">El Poble Nou de Benitatxell</label><label><input type="checkbox" name="plaatsen" value="Benissa">Benissa</label><label><input type="checkbox" name="plaatsen" value="Calpe">Calpe</label><label><input type="checkbox" name="plaatsen" value="Altea">Altea</label><label><input type="checkbox" name="plaatsen" value="Albir / L'Alfàs del Pi">Albir / L'Alfàs del Pi</label><label><input type="checkbox" name="plaatsen" value="La Nucía">La Nucía</label><label><input type="checkbox" name="plaatsen" value="Polop">Polop</label><label><input type="checkbox" name="plaatsen" value="Finestrat">Finestrat</label><label><input type="checkbox" name="plaatsen" value="Benidorm">Benidorm</label><label><input type="checkbox" name="plaatsen" value="La Vila Joiosa">La Vila Joiosa</label><label><input type="checkbox" name="plaatsen" value="Callosa d'en Sarrià">Callosa d'en Sarrià</label><label><input type="checkbox" name="plaatsen" value="Pedreguer">Pedreguer</label><label><input type="checkbox" name="plaatsen" value="Gata de Gorgos">Gata de Gorgos</label><label><input type="checkbox" name="plaatsen" value="Ondara">Ondara</label><label><input type="checkbox" name="plaatsen" value="Els Poblets">Els Poblets</label><label><input type="checkbox" name="plaatsen" value="El Verger">El Verger</label><label><input type="checkbox" name="plaatsen" value="Orba">Orba</label><label><input type="checkbox" name="plaatsen" value="Pego">Pego</label><label><input type="checkbox" name="plaatsen" value="Xaló (Jalón)">Xaló (Jalón)</label><label><input type="checkbox" name="plaatsen" value="Alcalalí">Alcalalí</label><label><input type="checkbox" name="plaatsen" value="Parcent">Parcent</label><label><input type="checkbox" name="plaatsen" value="Lliber">Lliber</label></div></div>
-        <div><p>Costa Blanca Zuid</p><div class="choices"><label><input type="checkbox" name="plaatsen" value="Alicante">Alicante</label><label><input type="checkbox" name="plaatsen" value="Santa Pola">Santa Pola</label><label><input type="checkbox" name="plaatsen" value="Gran Alacant">Gran Alacant</label><label><input type="checkbox" name="plaatsen" value="Guardamar del Segura">Guardamar del Segura</label><label><input type="checkbox" name="plaatsen" value="Torrevieja">Torrevieja</label><label><input type="checkbox" name="plaatsen" value="La Mata">La Mata</label><label><input type="checkbox" name="plaatsen" value="Ciudad Quesada / Rojales">Ciudad Quesada / Rojales</label><label><input type="checkbox" name="plaatsen" value="San Miguel de Salinas">San Miguel de Salinas</label><label><input type="checkbox" name="plaatsen" value="Los Montesinos">Los Montesinos</label><label><input type="checkbox" name="plaatsen" value="Algorfa">Algorfa</label><label><input type="checkbox" name="plaatsen" value="Benijófar">Benijófar</label><label><input type="checkbox" name="plaatsen" value="Punta Prima">Punta Prima</label><label><input type="checkbox" name="plaatsen" value="Orihuela Costa">Orihuela Costa</label><label><input type="checkbox" name="plaatsen" value="Playa Flamenca">Playa Flamenca</label><label><input type="checkbox" name="plaatsen" value="La Zenia">La Zenia</label><label><input type="checkbox" name="plaatsen" value="Cabo Roig">Cabo Roig</label><label><input type="checkbox" name="plaatsen" value="Campoamor">Campoamor</label><label><input type="checkbox" name="plaatsen" value="Villamartín">Villamartín</label><label><input type="checkbox" name="plaatsen" value="Pilar de la Horadada">Pilar de la Horadada</label><label><input type="checkbox" name="plaatsen" value="Torre de la Horadada">Torre de la Horadada</label></div></div>
-      </fieldset>
-      <label>Nieuwbouw of een bestaande woning?<select name="staat"><option value="">—</option><option>Nieuwbouw</option><option>Bestaande woning</option><option>Geen voorkeur</option></select></label>
-      <label>Type woning<select name="type"><option value="">—</option><option>Appartement</option><option>Penthouse (ático)</option><option>Villa</option><option>Vrijstaande woning (chalet)</option><option>Rijwoning (adosado)</option><option>Bungalow</option><option>Weet ik nog niet</option></select></label>
-      <label>Indicatief budget<select name="budget"><option value="">—</option><option>Tot € 200.000</option><option>€ 200.000 tot € 400.000</option><option>€ 400.000 tot € 600.000</option><option>€ 600.000 tot € 1.000.000</option><option>Meer dan € 1.000.000</option><option>Weet ik nog niet</option></select></label>
-      <label>Financiering<select name="financiering"><option value="">—</option><option>Eigen middelen</option><option>Hypotheek in Spanje</option><option>Eigen middelen en hypotheek</option><option>Weet ik nog niet</option></select></label>
-      <fieldset data-when="financiering=Hypotheek in Spanje"><label>Wilt u hulp bij de hypotheek?<select name="hypotheek"><option value="">—</option><option>Ja, graag</option><option>Nee, nu nog niet</option></select></label></fieldset>
-      <label>Wanneer wilt u kopen?<select name="tijdlijn"><option value="">—</option><option>Binnen 3 maanden</option><option>Binnen 3 tot 6 maanden</option><option>Binnen 6 tot 12 maanden</option><option>Ik oriënteer me nog</option></select></label>
-    </fieldset>
-    <fieldset data-when="onderwerp=ontwikkelen"><legend class="sr">Uw project</legend>
-      <label>Waar gaat uw interesse naar uit?<select name="interesse"><option value="">—</option><option>Een pand een andere bestemming geven (cambio de uso)</option><option>Een pand kopen en ontwikkelen</option><option>Mijn eigen pand ontwikkelen</option><option>Interieurontwerp en inrichting</option></select></label>
-      <label>Heeft u al een pand of een locatie?<select name="pand"><option value="">—</option><option>Ja</option><option>Nee, nog niet</option></select></label>
-      <fieldset data-when="pand=Ja"><label>Waar is het pand, en wat is het?<input name="pandomschrijving"></label></fieldset>
-      <label>Indicatief investeringsbedrag<select name="investering"><option value="">—</option><option>Tot € 50.000</option><option>€ 50.000 tot € 100.000</option><option>€ 100.000 tot € 250.000</option><option>€ 250.000 tot € 500.000</option><option>Meer dan € 500.000</option><option>Weet ik nog niet</option></select></label>
-      <label>Welk rendement verwacht u?<select name="rendement"><option value="">—</option><option>Tot 10%</option><option>10% tot 15%</option><option>15% tot 20%</option><option>Meer dan 20%</option><option>Weet ik nog niet</option></select></label>
-      <label>Wanneer wilt u beginnen?<select name="tijdlijn"><option value="">—</option><option>Binnen 3 maanden</option><option>Binnen 3 tot 6 maanden</option><option>Binnen 6 tot 12 maanden</option><option>Ik oriënteer me nog</option></select></label>
-    </fieldset>
-    <label>Land<select name="land"><option value="">—</option><option>Nederland</option><option>België</option><option>Anders</option></select></label>
-    <label>Hoe wilt u contact?<select name="voorkeur"><option value="">—</option><option>Telefoon</option><option>E-mail</option><option>WhatsApp</option><option>Videogesprek</option></select></label>
-    <label class="wide">Uw bericht<textarea name="bericht" rows="5"></textarea></label>
-    <label class="check wide"><input type="checkbox" name="akkoord" required><span>Ik ga akkoord met de <a href="/nl/privacy/">privacyverklaring</a>.</span></label>
-    <div class="wide"><button class="btn" type="submit">Vraag de kennismaking aan</button></div>
-    <p class="wide notice shown" id="intake-notice"><span class="ph">[Concept: dit formulier verzendt nog niets. Uw gegevens zijn niet verstuurd en niet opgeslagen.]</span></p>
-  </form>
-  <p class="mail">Of mail naar <a class="mail-link" href="mailto:info@kaireongroup.com">info@kaireongroup.com</a>.</p>
+  <p class="lede">Schrijf ons waar u naar zoekt: een woning om te kopen of een pand om te ontwikkelen. Ons e-mailadres is <a class="mail-link" href="mailto:office@kaireongroup.com">office@kaireongroup.com</a>.</p>
+  <p class="mail"><a class="btn" href="mailto:office@kaireongroup.com">Mail ons voor een kennismaking</a></p>
   </div>
   <aside>
     <h2>Direct contact</h2>
@@ -107,43 +71,19 @@
       <text x="120" y="80" text-anchor="middle">contact</text><circle class="stop" cx="200" cy="40" r="12"/>
       <text x="200" y="80" text-anchor="middle">gesprek</text><circle class="stop" cx="280" cy="40" r="12"/>
       <text x="280" y="80" text-anchor="middle">voorstel</text>
-    </svg><figcaption>Na uw bericht nemen wij contact op, op de manier die u kiest. Het eerste gesprek verplicht u tot niets.</figcaption></figure>
+    </svg><figcaption>Na uw bericht nemen wij contact op. Het eerste gesprek verplicht u tot niets.</figcaption></figure>
 <div class="rows steps">
-  <div><h3><span class="n">1.</span> Wij lezen uw antwoorden</h3><p>Uw bericht komt bij de collega voor uw onderwerp: kopen of ontwikkelen. Zo hoeft u uw verhaal niet opnieuw te doen.</p></div>
-  <div><h3><span class="n">2.</span> Wij nemen contact op</h3><p>Op de manier die u kiest: telefoon, e-mail, WhatsApp of een videogesprek.</p></div>
+  <div><h3><span class="n">1.</span> Wij lezen uw bericht</h3><p>Een collega leest uw bericht.</p></div>
+  <div><h3><span class="n">2.</span> Wij nemen contact op</h3><p>Wij mailen u terug. Belt u liever? Schrijf dan uw telefoonnummer in uw bericht.</p></div>
   <div><h3><span class="n">3.</span> Het eerste gesprek</h3><p>U kunt al uw vragen stellen.</p></div>
   <div><h3><span class="n">4.</span> Een voorstel</h3><p>Na het gesprek krijgt u een persoonlijk voorstel.</p></div>
 </div>
 </div></section>
-<script>
-  var form = document.getElementById('intake');
-  var topic = new URLSearchParams(location.search).get('onderwerp');
-  // Only a subject that the form has. An old link with another subject keeps the first choice.
-  var subject = form.elements.onderwerp;
-  if ([].some.call(subject.options, function (o) { return o.value === topic; })) subject.value = topic;
-  // Show a part only when its condition holds. A hidden part is switched off, so that its answers are not sent.
-  function sync() {
-    form.querySelectorAll('[data-when]').forEach(function (part) {
-      var rule = part.getAttribute('data-when').split('=');
-      var field = form.elements[rule[0]];
-      var on = field.value === rule[1] && !field.matches(':disabled');
-      part.hidden = !on;
-      part.disabled = !on;
-    });
-  }
-  form.addEventListener('change', sync);
-  sync();
-  // Draft only: stop the form, so that no data leaves the browser. Replace this when the form gets a destination.
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    document.getElementById('intake-notice').scrollIntoView({ block: 'center' });
-  });
-</script>
 </main>
 <footer class="site-foot"><div class="wrap">
   <img class="logo" src="/assets/img/logo-wit.png" alt="Kaireon Property Group" width="900" height="226" loading="lazy">
   <div><p><a class="mail-link" href="mailto:info@kaireongroup.com">info@kaireongroup.com</a></p><p>Calle Marqués de Montortal 2, Valencia</p></div>
-  <div class="links"><a href="/nl/aviso-legal/">Aviso legal</a><a href="/nl/privacy/">Privacyverklaring</a><a href="/nl/cookies/">Cookieverklaring</a></div>
+  
   <p class="rights">© 2026 Kaireon</p>
   <div class="wordmark" aria-hidden="true"></div>
   
